@@ -187,17 +187,16 @@
 			"comingSoon": "no"
 		},
 		{
-			"name": "The Great Wagon Road",
-			"style": "German Pilsner",
-			"description": "A crisp, dry biscuity and bready German Pilsner with an earthy bitter bite! Named after the old immigration route taken by German settlers when they came to America! A leg of this route once ran through what is now Martinsville city!",
-			"abv": "5.0",
-			"ibu": "36",
+			"name": "Scuffling Up Hops W/ French Hops",
+			"style": "New England IPA",
+			"description": "This variation of our NEIPA series features a unique blend of French hops (Mistral, Triskel, & Barbe Rouge). Bursting with notes of citrus, tropical fruit, and a little strawberry complemented by subtle floral, spicy and herbal undertones. Smooth, soft, and refreshing with a balanced bitterness.",
+			"abv": "6.5",
+			"ibu": "35",
 			"picture": "",
 			"tap_room": {
-				"5oz": "$2.50",
-				"8oz": "$4.00",
-				"16oz": "$6.00",
-				"20oz": "$6.50"
+				"5oz": "$3.25",
+				"8oz": "$5.00",
+				"16oz": "$7.50"
 			},
 			"available": "yes",
 			"comingSoon": "no"
