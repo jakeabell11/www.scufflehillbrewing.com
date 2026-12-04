@@ -171,16 +171,16 @@
 			"guest" : "no"
 		},
 		{
-			"name": "Sour Cherry Lime Vanilla Mead",
-			"style": "Sweet Melomel Mead",
+			"name": "Chardonnay",
+			"style": "Dry White Wine",
 			"producer": "",
-			"description": "A refreshing mead blending tart sour cherries, zesty lime, and smooth vanilla for a perfect balance of sweet and tart flavors.",
-			"abv": "13.1",
+			"description": "A smooth, buttery Chardonnay with notes of pear, subtle citrus, and light oak.",
+			"abv": "12.0",
 			"picture": "",
 			"tap_room": {
-				"2oz": "$2.85",
-				"6oz": "$8.50",
-				"Bottle": "$32.00"
+				"2oz": "$2.50",
+				"6oz": "$7.50",
+				"Bottle": "$20.00"
 			},
 			"available": "yes",
 			"comingSoon": "no",
