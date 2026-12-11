@@ -232,17 +232,17 @@
 			"comingSoon": "no"
 		},
 		{
-			"name": "Red Hill Wit",
-			"style": "Sour Cherry Belgian Witbier",
-			"description": "A refreshing Belgian Witbier with tart sour cherry, soft wheat, and classic citrusy spice. Mahlab adds a subtle almond-like, cherry-kernal character with hints of vanilla and warm spice giving this brew a unique depth while keeping the finish crisp and fruity. Takes the name from Patrick Henry's estate Red Hill.",
-			"abv": "4.9",
-			"ibu": "18",
+			"name": "Mill Town",
+			"style": "Vienna Lager",
+			"description": "A smooth amber lager with toasty malt, light breadiness, mild hop bitterness, and a crisp, clean finish. The name comes from a tid bit of our local history. Throughout much of the 20th century, Martinsville and Henry County were major centers of textile manufacturing. Mills provided jobs for generations of local families, helping shape the region’s economy, neighborhoods, and working-class identity.",
+			"abv": "5.7",
+			"ibu": "25",
 			"picture": "",
 			"tap_room": {
-				"5oz": "$2.75",
-				"8oz": "$4.25",
-				"16oz": "$6.50",
-				"20oz": "$7.00"
+				"5oz": "$2.50",
+				"8oz": "$4.00",
+				"16oz": "$6.00",
+				"20oz": "$6.50"
 			},
 			"available": "yes",
 			"comingSoon": "no"
