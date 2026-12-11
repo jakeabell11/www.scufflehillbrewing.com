@@ -218,15 +218,16 @@
 			"comingSoon": "no"
 		},
 		{
-			"name": "Peppermint Mocha",
-			"style": "Imperial Milk Stout",
-			"description": "A rich, chocolate forward stout with indulgent mocha flavors, creaminess from lactose, and a touch of peppermint",
-			"abv": "9.1",
-			"ibu": "35",
+			"name": "Sweater Weather",
+			"style": "Winter Warmer",
+			"description": "A rich, malty winter ale brewed with cinnamon, nutmeg, clove, and ginger, offering a festive spice profile and a smooth, warming finish.",
+			"abv": "6.7",
+			"ibu": "19",
 			"picture": "",
 			"tap_room": {
-				"5oz": "$3.75",
-				"13oz": "$8.00"
+				"5oz": "$2.75",
+				"8oz": "$4.25",
+				"16oz": "$6.50"
 			},
 			"available": "yes",
 			"comingSoon": "no"
