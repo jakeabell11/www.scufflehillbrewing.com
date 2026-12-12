@@ -142,15 +142,16 @@
 			"comingSoon": "no"
 		},
 		{
-			"name": "D&W: Train to Nowhere",
-			"style": "Imperial Maple Oatmeal Stout",
-			"description": "All the tasting notes of our Flagship Dick & Willie Maple Oatmeal Stout but stronger and more robust!",
-			"abv": "10.2",
-			"ibu": "19",
+			"name": "Darkwater Project",
+			"style": "Black IPA",
+			"description": "This IPA pours black as night with hints of citrus with a resinous pine bitterness, followed by a smooth chocolate finish. Dry-hopped with Cascade and Nugget hops.",
+			"abv": "6.3",
+			"ibu": "63",
 			"picture": "",
 			"tap_room": {
-				"5oz": "$4.25",
-				"10oz": "$8.50"
+				"5oz": "$3.00",
+				"8oz": "$4.50",
+				"16oz": "$7.00"
 			},
 			"available": "yes",
 			"comingSoon": "no"
